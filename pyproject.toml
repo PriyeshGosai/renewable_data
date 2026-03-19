@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools-scm"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "re_profiles"
+version = "0.1.0"
+description = "Hourly renewable energy capacity factor profiles (solar & wind)"
+requires-python = ">=3.9"
+dependencies = ["pandas"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.setuptools.package-data]
+"re_profiles.data" = ["*.csv"]
